@@ -42,8 +42,8 @@ Os DTOs seguem o formato JSON abaixo, com o campo `contexto` obrigatório na ent
 **Pré-requisito:** [.NET 6 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 ```bash
-git clone https://github.com/manu4566/Watson.git
-cd Watson
+git clone https://github.com/manu4566/watson-mensagens-dotnet.git
+cd watson-mensagens-dotnet
 
 dotnet restore
 
